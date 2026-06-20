@@ -1,0 +1,12 @@
+# Runtime
+Flask>=3.0
+Werkzeug>=3.0          # generate_password_hash / check_password_hash, send_from_directory
+MarkupSafe>=2.1        # escape()
+
+# Security tooling used in the review
+bandit>=1.7            # static analysis (SAST)
+pip-audit>=2.7         # dependency vulnerability scanning
+
+# Docs / visuals (only needed to regenerate docs/ via make_visuals.py)
+matplotlib>=3.7
+pillow>=10.0
